@@ -1,0 +1,18 @@
+C:\Users\Darie\Desktop\ProjektiFTN\Priprema_K2\Priprema_K2\Common\bin\Debug\Common.dll
+C:\Users\Darie\Desktop\ProjektiFTN\Priprema_K2\Priprema_K2\Common\bin\Debug\Common.pdb
+C:\Users\Darie\Desktop\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\Darie\Desktop\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\Darie\Desktop\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.dll
+C:\Users\Darie\Desktop\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\ProjektiFTN\Priprema_K2\Priprema_K2\Common\bin\Debug\Common.dll
+C:\Users\Lenovo\OneDrive\Radna povrsina\ProjektiFTN\Priprema_K2\Priprema_K2\Common\bin\Debug\Common.pdb
+C:\Users\Lenovo\OneDrive\Radna povrsina\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Radna povrsina\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.dll
+C:\Users\Lenovo\OneDrive\Radna povrsina\ProjektiFTN\Priprema_K2\Priprema_K2\Common\obj\Debug\Common.pdb
+C:\Users\Darije\OneDrive\Radna površina\ProjektiFTN\ProjektiFTN\Tatijana projekat\SmartGrid\Common\bin\Debug\Common.dll
+C:\Users\Darije\OneDrive\Radna površina\ProjektiFTN\ProjektiFTN\Tatijana projekat\SmartGrid\Common\bin\Debug\Common.pdb
+C:\Users\Darije\OneDrive\Radna površina\ProjektiFTN\ProjektiFTN\Tatijana projekat\SmartGrid\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\Darije\OneDrive\Radna površina\ProjektiFTN\ProjektiFTN\Tatijana projekat\SmartGrid\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\Darije\OneDrive\Radna površina\ProjektiFTN\ProjektiFTN\Tatijana projekat\SmartGrid\Common\obj\Debug\Common.dll
+C:\Users\Darije\OneDrive\Radna površina\ProjektiFTN\ProjektiFTN\Tatijana projekat\SmartGrid\Common\obj\Debug\Common.pdb

@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Server\\LibraryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Server\\LibraryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5772B4-19A3-4D93-BD97-DEA31A2F7447}|Client\\Client.csproj|C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E5772B4-19A3-4D93-BD97-DEA31A2F7447}|Client\\Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Common\\ILibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Common\\ILibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Common\\LibrarySubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Common\\LibrarySubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILibrary.cs",
+              "DocumentMoniker": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Common\\ILibrary.cs",
+              "RelativeDocumentMoniker": "Common\\ILibrary.cs",
+              "ToolTip": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Common\\ILibrary.cs",
+              "RelativeToolTip": "Common\\ILibrary.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:31:41.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Client\\Program.cs",
+              "RelativeDocumentMoniker": "Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Client\\Program.cs",
+              "RelativeToolTip": "Client\\Program.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:31:41.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibrarySubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Common\\LibrarySubscriber.cs",
+              "RelativeDocumentMoniker": "Common\\LibrarySubscriber.cs",
+              "ToolTip": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Common\\LibrarySubscriber.cs",
+              "RelativeToolTip": "Common\\LibrarySubscriber.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAAA0AAABiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:31:41.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Server\\LibraryService.cs",
+              "RelativeDocumentMoniker": "Server\\LibraryService.cs",
+              "ToolTip": "C:\\Users\\Darije\\OneDrive\\Radna povr\u0161ina\\ProjektiFTN\\ProjektiFTN\\Tatijana projekat\\Priprema_K2\\Priprema_K2\\Server\\LibraryService.cs",
+              "RelativeToolTip": "Server\\LibraryService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:31:41.472Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
